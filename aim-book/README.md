@@ -5,7 +5,7 @@ Companion notebooks. Open them in Colab from the links, then save a copy to your
 
 | Chapter | Title | Notebook |
 | --- | --- | --- |
-| 1 | Algorithms, Data, and the Rise of Data-Driven Marketing | [Colab](https://colab.research.google.com/github/LuigiLaura/book-notebooks/blob/main/aim-book/ch01-first-steps.ipynb) |
+| 1 | Algorithms, Machines, and Data | [Colab](https://colab.research.google.com/github/LuigiLaura/book-notebooks/blob/main/aim-book/ch01-first-steps.ipynb) |
 | 2 | What Is Artificial Intelligence? | [Colab](https://colab.research.google.com/github/LuigiLaura/book-notebooks/blob/main/aim-book/ch02-ai-playground.ipynb) |
 | 3 | Marketing Data: Sources, Quality, and Preparation | [Colab](https://colab.research.google.com/github/LuigiLaura/book-notebooks/blob/main/aim-book/ch03-eda.ipynb) |
 | 4 | Predicting Numbers: Linear Regression | [Colab](https://colab.research.google.com/github/LuigiLaura/book-notebooks/blob/main/aim-book/ch04-regression.ipynb) |
