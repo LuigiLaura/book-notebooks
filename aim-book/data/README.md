@@ -22,4 +22,6 @@ Small extracts for teaching. Licences are those declared on Kaggle or by the ori
 | `kaggle/ch14-amazon-products.csv` | asaniczka/amazon-products-dataset-2023-1-4m-products | ODC-By |
 | `kaggle/ch15-adult-income.csv` | uciml/adult-census-income; Kohavi (1996), UCI Adult | CC0 |
 
+The practice versions in `kaggle/` are rebuilt from the originals by `kaggle/make_simplified.py`.
+
 The Telco Customer Churn data (chapter 5) are read directly from IBM's repository.
